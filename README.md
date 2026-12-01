@@ -10,7 +10,7 @@ Portfolio: [dacruz.vercel.app](https://dacruz.vercel.app) | LinkedIn: [dacruz24]
 
 ## Recent work
 
-**[veilbench](https://github.com/Exalt24/veilbench)** is a Python lab that finds and removes personal data from raw text and records, then measures whether the result is private and still useful. Rules alone left an identifier readable in 59 percent of redacted records, and rules plus a statistical model left it in 5 percent. It was built and tested on a seeded generated corpus of sample records, and a mutation check broke 44 guards one at a time, all caught.
+**[veilbench](https://github.com/Exalt24/veilbench)** is a Python project that finds and removes personal data from text and records, then measures whether the result is private and useful. It also scrubs text before an outside model reads it, with keyed reversible aliases, a vault for exact restore, an egress gate and a stream scrubber. Rules alone left an identifier readable in 59 percent of redacted records and with a statistical model 5 percent, on a generated corpus.
 
 **[stepchaser](https://github.com/Exalt24/stepchaser)** is a small business operations kit on n8n: onboarding that chases a partner for what is still missing, appointment reminders across time zones, a lead router that hands any doubt to a person, and a custom GPT package. On 80 messages written before the first run, the router handed off all 34 that needed a person on one hosted model. It was built and tested on a local n8n in Docker, a mail catcher and made-up partners, bookings and leads, with each of 29 safeguards broken on purpose.
 
