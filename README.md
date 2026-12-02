@@ -10,7 +10,7 @@ Portfolio: [dacruz.vercel.app](https://dacruz.vercel.app) | LinkedIn: [dacruz24]
 
 ## Recent work
 
-**[kiosk-fleet-lab](https://github.com/Exalt24/kiosk-fleet-lab)** is a native Android tablet app that locks itself in as a kiosk, with a control server and one dashboard for a master and each venue's operators. The tablet pairs from a code, plays slides, pictures and video offline, installs its own updates after a SHA-256 check, and runs games that a customer pays for from their phone with a QR code. It passed 16 emulator steps on a 7 inch screen and its 146 server tests held against 33 deliberate breakages. Run on an Android emulator, with a pay page standing in for a hosted checkout.
+**[kiosk-fleet-lab](https://github.com/Exalt24/kiosk-fleet-lab)** is a native Android tablet app that locks itself in as a kiosk, with a control server and one dashboard for a master and each venue's operators. The tablet pairs from a code, plays slides, pictures and video offline, installs its own updates after a SHA-256 check, and runs games that a customer pays for from their phone with a QR code. It passed 16 emulator steps on a 7 inch screen and its 147 server tests held against 33 deliberate breakages. Run on an Android emulator, with a pay page standing in for a hosted checkout.
 
 **[veilbench](https://github.com/Exalt24/veilbench)** is a Python project that finds and removes personal data from text and records, then measures whether the result is private and useful. It also scrubs text before an outside model reads it, with keyed reversible aliases, a vault for exact restore, an egress gate and a stream scrubber. Rules alone left an identifier readable in 59 percent of redacted records and with a statistical model 5 percent, on a generated corpus.
 
