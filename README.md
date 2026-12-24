@@ -28,8 +28,6 @@ Earlier projects: [AutoFlow Pro](https://github.com/Exalt24/autoflow-pro), [mult
 - **Automation:** n8n, Zapier, Make, GoHighLevel, HubSpot, Playwright
 - **Infrastructure:** Docker, AWS, Cloudflare, Terraform, GitHub Actions
 
-The [full list](SKILLS.md) is in its own file.
-
 ## Work with me
 
 I'm open to remote contract and full-time work. Email is the fastest way to reach me.
