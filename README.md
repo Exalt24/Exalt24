@@ -1,6 +1,6 @@
 # Daniel Alexis Cruz
 
-I build AI agents, backends and the integrations that connect them to the tools a business already uses.
+I'm a software developer in Cebu, Philippines. I build AI agents, backends and the integrations that connect them to the tools a business already uses.
 
 Portfolio: [dacruz.vercel.app](https://dacruz.vercel.app) | LinkedIn: [dacruz24](https://linkedin.com/in/dacruz24) | Email: [danielalexiscruz.pro@gmail.com](mailto:danielalexiscruz.pro@gmail.com)
 
@@ -10,7 +10,7 @@ Portfolio: [dacruz.vercel.app](https://dacruz.vercel.app) | LinkedIn: [dacruz24]
 
 **[api-analytics-hub](https://github.com/Exalt24/api-analytics-hub)** loads Shopify, Shopee, Lazada and TikTok Shop data into one PostgreSQL database, tested on a Shopify development store and on stand-in servers for the marketplaces, with row level security keeping each tenant's data separate.
 
-**[clio-matter-bridge](https://github.com/Exalt24/clio-matter-bridge)** connects to Clio Manage over OAuth with verified webhooks, and reads the rate limit from Clio's response headers.
+**[clio-matter-bridge](https://github.com/Exalt24/clio-matter-bridge)** connects a law firm's Clio Manage account to other tools, with OAuth sign in and verified webhooks.
 
 **[xerlane](https://github.com/Exalt24/xerlane)** loads Primavera schedules and costs into PostgreSQL, then reconciles the totals against the source file.
 
@@ -18,7 +18,7 @@ Portfolio: [dacruz.vercel.app](https://dacruz.vercel.app) | LinkedIn: [dacruz24]
 
 **[sheetdesk](https://github.com/Exalt24/sheetdesk)** is Google Apps Script tooling that runs marketing reports from one Google Sheet. The Mailchimp sync can be rerun without adding anyone twice.
 
-Earlier projects: [AutoFlow Pro](https://github.com/Exalt24/autoflow-pro), [multi-agent-research](https://github.com/Exalt24/multi-agent-research), [AreteusML](https://github.com/Exalt24/AreteusML), [sipclerk](https://github.com/Exalt24/sipclerk), [wordpress-elementor-lab](https://github.com/Exalt24/wordpress-elementor-lab), [peerloom](https://github.com/Exalt24/peerloom), and the rest of my [repositories](https://github.com/Exalt24?tab=repositories). Open source: a merged theming fix in [React95](https://github.com/React95/React95).
+Earlier projects: [AutoFlow Pro](https://github.com/Exalt24/autoflow-pro), [multi-agent-research](https://github.com/Exalt24/multi-agent-research), [AreteusML](https://github.com/Exalt24/AreteusML), [sipclerk](https://github.com/Exalt24/sipclerk), [wordpress-elementor-lab](https://github.com/Exalt24/wordpress-elementor-lab), [peerloom](https://github.com/Exalt24/peerloom), and the rest of my [repositories](https://github.com/Exalt24?tab=repositories). Open source: a merged theming fix in [React95](https://github.com/React95/React95/pull/590).
 
 ## What I work with
 
