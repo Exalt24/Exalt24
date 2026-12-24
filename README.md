@@ -10,9 +10,9 @@ Portfolio: [dacruz.vercel.app](https://dacruz.vercel.app) | LinkedIn: [dacruz24]
 
 **[api-analytics-hub](https://github.com/Exalt24/api-analytics-hub)** loads Shopify, Shopee, Lazada and TikTok Shop data into one PostgreSQL database, tested on a Shopify development store and on stand-in servers for the marketplaces, with row level security keeping each tenant's data separate.
 
-**[clio-matter-bridge](https://github.com/Exalt24/clio-matter-bridge)** connects a law firm's Clio Manage account to other tools, with OAuth sign in and verified webhooks.
+**[clio-matter-bridge](https://github.com/Exalt24/clio-matter-bridge)** reads a Clio Manage account with OAuth sign in, verifies its webhooks and limits which matter fields could reach a language model. Tested on a developer trial account.
 
-**[xerlane](https://github.com/Exalt24/xerlane)** loads Primavera XER schedules and cost CSVs into PostgreSQL, then reconciles the totals against the source file.
+**[xerlane](https://github.com/Exalt24/xerlane)** loads Primavera XER schedules and cost CSVs into PostgreSQL, then reconciles the totals against the source file. Tested on generated schedules.
 
 **[enterprise-rag-knowledge-base](https://github.com/Exalt24/enterprise-rag-knowledge-base)** is document retrieval on FastAPI and Qdrant, with a retrieval regression check that runs in CI.
 
