@@ -18,7 +18,7 @@ Portfolio: [dacruz.vercel.app](https://dacruz.vercel.app) | LinkedIn: [dacruz24]
 
 **[sheetdesk](https://github.com/Exalt24/sheetdesk)** is a bunch of Google Apps Script for a small marketing agency. You can rerun the Mailchimp push and nobody gets added twice.
 
-Earlier projects: [AutoFlow Pro](https://github.com/Exalt24/autoflow-pro), [multi-agent-research](https://github.com/Exalt24/multi-agent-research), [AreteusML](https://github.com/Exalt24/AreteusML), [sipclerk](https://github.com/Exalt24/sipclerk), [peerloom](https://github.com/Exalt24/peerloom), and the rest of my [repositories](https://github.com/Exalt24?tab=repositories). Open source: a merged theming fix in [React95](https://github.com/React95/React95).
+Earlier projects: [AutoFlow Pro](https://github.com/Exalt24/autoflow-pro), [multi-agent-research](https://github.com/Exalt24/multi-agent-research), [AreteusML](https://github.com/Exalt24/AreteusML), [sipclerk](https://github.com/Exalt24/sipclerk), [wordpress-elementor-lab](https://github.com/Exalt24/wordpress-elementor-lab), [peerloom](https://github.com/Exalt24/peerloom), and the rest of my [repositories](https://github.com/Exalt24?tab=repositories). Open source: a merged theming fix in [React95](https://github.com/React95/React95).
 
 ## What I work with
 
