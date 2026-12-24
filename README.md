@@ -8,7 +8,7 @@ Portfolio: [dacruz.vercel.app](https://dacruz.vercel.app) | LinkedIn: [dacruz24]
 
 **[ghl-tenant-bridge](https://github.com/Exalt24/ghl-tenant-bridge)** syncs GoHighLevel into Supabase for a roofing workflow. Field photos queue on the phone when there's no signal and upload later.
 
-**[api-analytics-hub](https://github.com/Exalt24/api-analytics-hub)** pulls Shopify, Shopee, Lazada and TikTok Shop into one PostgreSQL database, with row level security keeping each tenant's data separate.
+**[api-analytics-hub](https://github.com/Exalt24/api-analytics-hub)** has connectors that load Shopify, Shopee, Lazada and TikTok Shop data into one PostgreSQL database, with row level security keeping each tenant's data separate.
 
 **[clio-matter-bridge](https://github.com/Exalt24/clio-matter-bridge)** connects to Clio Manage over OAuth with verified webhooks, and reads the rate limit from Clio's response headers.
 
