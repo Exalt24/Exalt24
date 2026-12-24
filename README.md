@@ -6,7 +6,7 @@ Portfolio: [dacruz.vercel.app](https://dacruz.vercel.app) | LinkedIn: [dacruz24]
 
 ## Recent work
 
-**[ghl-tenant-bridge](https://github.com/Exalt24/ghl-tenant-bridge)** takes GoHighLevel contact webhooks into Supabase for a roofing workflow. Field photos queue offline and upload once there's signal again.
+**[ghl-tenant-bridge](https://github.com/Exalt24/ghl-tenant-bridge)** pulls GoHighLevel contacts and opportunities into Supabase for a roofing workflow. Field photos queue on the phone when there's no signal and upload when it returns. Tested on a HighLevel developer sandbox and an Android emulator.
 
 **[api-analytics-hub](https://github.com/Exalt24/api-analytics-hub)** loads Shopify, Shopee, Lazada and TikTok Shop data into one PostgreSQL database, tested on a Shopify development store and on stand-in servers for the marketplaces, with row level security keeping each tenant's data separate.
 
