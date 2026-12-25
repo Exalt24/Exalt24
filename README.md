@@ -27,7 +27,7 @@ Earlier projects: [AutoFlow Pro](https://github.com/Exalt24/autoflow-pro), [mult
 - **AI:** LangGraph, LlamaIndex, MCP, RAG, Qdrant, Claude Code, evaluation and fine-tuning
 - **Backend:** Python, TypeScript, Go, FastAPI, Node.js, PostgreSQL, Redis
 - **Web and mobile:** React, Next.js, Shopify, WordPress, Flutter, React Native
-- **Automation:** n8n, Zapier, Webflow, GoHighLevel, HubSpot, Playwright
+- **Automation:** n8n, Zapier, Webflow, GoHighLevel, HubSpot, Google Business Profile, Playwright
 - **Infrastructure:** Docker, AWS, Cloudflare, Terraform, GitHub Actions
 
 ## Work with me
