@@ -20,7 +20,7 @@ Portfolio: [dacruz.vercel.app](https://dacruz.vercel.app) | LinkedIn: [dacruz24]
 
 **[sheetdesk](https://github.com/Exalt24/sheetdesk)** is Google Apps Script tooling that runs marketing reports from one Google Sheet. The report, PDF and web app ran on a real Google account, and the Mailchimp sync ran twice from my machine against a free Mailchimp account without adding anyone twice.
 
-Earlier projects: [AutoFlow Pro](https://github.com/Exalt24/autoflow-pro), [multi-agent-research](https://github.com/Exalt24/multi-agent-research), [AreteusML](https://github.com/Exalt24/AreteusML), [sipclerk](https://github.com/Exalt24/sipclerk), [wordpress-elementor-lab](https://github.com/Exalt24/wordpress-elementor-lab), [peerloom](https://github.com/Exalt24/peerloom), and the rest of my [repositories](https://github.com/Exalt24?tab=repositories). Open source: a merged theming fix in [React95](https://github.com/React95/React95/pull/590).
+Earlier projects: [AutoFlow Pro](https://github.com/Exalt24/autoflow-pro), [multi-agent-research](https://github.com/Exalt24/multi-agent-research), [AreteusML](https://github.com/Exalt24/AreteusML) ([demo](https://areteusml.streamlit.app), slow to wake), [sipclerk](https://github.com/Exalt24/sipclerk), [wordpress-elementor-lab](https://github.com/Exalt24/wordpress-elementor-lab), [peerloom](https://github.com/Exalt24/peerloom), and the rest of my [repositories](https://github.com/Exalt24?tab=repositories). Open source: a merged theming fix in [React95](https://github.com/React95/React95/pull/590).
 
 ## What I work with
 
