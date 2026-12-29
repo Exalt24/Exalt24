@@ -8,7 +8,7 @@ Portfolio: [dacruz.vercel.app](https://dacruz.vercel.app) | LinkedIn: [dacruz24]
 
 **[agent-harness-lab](https://github.com/Exalt24/agent-harness-lab)** is a small TypeScript agent harness with loop guards, an eval that scores a model with confidence intervals and a token cost ledger.
 
-**[ghl-tenant-bridge](https://github.com/Exalt24/ghl-tenant-bridge)** pulls GoHighLevel contacts and opportunities into Supabase for a sample roofing workflow. Field photos queue on the phone when there's no signal and upload when it returns. Tested on a HighLevel developer sandbox and an Android emulator.
+**[ghl-tenant-bridge](https://github.com/Exalt24/ghl-tenant-bridge)** pulls GoHighLevel contacts and opportunities into Supabase for a sample roofing workflow, and writes a morning sales report with KPI reporting per salesperson to a page and an Excel workbook. Field photos queue on the phone when there's no signal and upload when it returns. Tested on a HighLevel developer sandbox and an Android emulator.
 
 **[api-analytics-hub](https://github.com/Exalt24/api-analytics-hub)** loads Shopify, Shopee, Lazada and TikTok Shop data into one PostgreSQL database, tested on a Shopify development store and on stand-in servers for the marketplaces, with row level security keeping each tenant's data separate.
 
