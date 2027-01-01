@@ -25,7 +25,7 @@ Earlier projects: [AutoFlow Pro](https://github.com/Exalt24/autoflow-pro) (now w
 ## What I work with
 
 - **AI:** LangGraph, LlamaIndex, MCP, RAG, Qdrant, Claude Code, evaluation and fine-tuning
-- **Backend:** Python, TypeScript, Go, FastAPI, Node.js, PostgreSQL, Redis
+- **Backend:** Python, TypeScript, Go, FastAPI, Node.js, PostgreSQL, MySQL, stored procedures, Redis
 - **Web and mobile:** React, Next.js, Shopify, WordPress, Flutter, React Native
 - **Automation:** n8n, Zapier, Webflow, GoHighLevel, HubSpot, Google Business Profile, HaloPSA, Hudu, Yeastar, RingCentral, Auto-Dialer, OpenClaw, Playwright
 - **Infrastructure:** Docker, AWS, Cloudflare, Terraform, GitHub Actions
